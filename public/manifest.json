@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Cemi",
+  "version": "1.0.0",
+  "description": "Continue from where you left in a web page",
+  "permissions": ["tabs", "storage", "notifications", "scripting"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": ["https://*/*", "http://*/*"],
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": {
+      "16": "icons/icon128.png",
+      "24": "icons/icon128.png",
+      "32": "icons/icon128.png"
+    }
+  }
+}
